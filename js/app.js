@@ -537,6 +537,36 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
+/* ----------------------------------------------------------------------
+       8. DYNAMIC IMAGEOBJECT JSON-LD (Exposes All 208–500 Titles & Alt Texts)
+       ---------------------------------------------------------------------- */
+    function injectImageGallerySchema() {
+        if (!Array.isArray(ARCHIVE_DATA) || ARCHIVE_DATA.length === 0) return;
+        const base = window.location.href.split("#")[0].replace(/\/index\.html$/i, "/");
+        const cleanBase = base.endsWith("/") ? base : `${base}/`;
+
+        const schema = {
+            "@context": "https://schema.org",
+            "@type": "ImageGallery",
+            "name": "The Synchrony Wing — Unrepeatable Moments Archive",
+            "url": `${cleanBase}#archive`,
+            "associatedMedia": ARCHIVE_DATA.map((item) => ({
+                "@type": "ImageObject",
+                "contentUrl": `${cleanBase}${getImagePath(item)}`,
+                "name": item.subtitle ? `${item.title} — ${item.subtitle}` : item.title,
+                "description": item.alt || item.story,
+                "caption": item.alt || item.title
+            }))
+        };
+
+        const script = document.createElement("script");
+        script.type = "application/ld+json";
+        script.textContent = JSON.stringify(schema);
+        document.head.appendChild(script);
+    }
+    injectImageGallerySchema();
+
+
     // Boot Observatory & Auto-Trace images/ folder
     renderCircles();
     renderFrameworkDecks();
