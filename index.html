@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="google-site-verification" content="sV-GbHunxQQQZ9jA2OkxU-GrkRwJVFNg1TfJAHSKgtM" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Synchrony Wing — An in situ farmland archive of unrepeatable moments where nature and time intersect. Developing Green Thinking for Green Skills aligned with UNESCO ESD 2030 & UN SDGs.">
+    <title>The Synchrony Wing | Museum of Temporary Forms</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Minimal Sticky Top Navigation with Top-Left Logo + Montserrat Brand Text -->
+    <nav class="top-nav" aria-label="Primary navigation">
+        <a href="#hero" class="nav-brand-stack" aria-label="Beyond Sustainability — The Continuity Home">
+            <img src="assets/logo.png" alt="Beyond Sustainability — The Continuity Logo" class="nav-logo-img">
+            <div class="nav-brand-text">
+                <span class="brand-main">BEYOND SUSTAINABILITY</span>
+                <span class="brand-sub">
+                    <span class="brand-rule" aria-hidden="true"></span>
+                    THE CONTINUITY
+                    <span class="brand-rule" aria-hidden="true"></span>
+                </span>
+            </div>
+        </a>
+
+        <div class="nav-links">
+            <a href="#pillars">Philosophy</a>
+            <a href="#global-framework">UNESCO &amp; SDGs</a>
+            <a href="#archive">Archive</a>
+        </div>
+    </nav>
+
+    <!-- 1] FULL-SCREEN 1920x1080 HERO BANNER -->
+    <header id="hero" class="hero-section">
+        <div class="hero-bg" role="img" aria-label="In situ farm nature intersection hero banner"></div>
+        <div class="hero-scrim"></div>
+
+        <div class="hero-content">
+            <p class="hero-kicker">Museum of Temporary Forms &nbsp;·&nbsp; In Situ Farm Observatory</p>
+            <h1 class="hero-title">The Synchrony Wing</h1>
+            <p class="hero-subtitle">Developing Green Thinking for Green Skills — Learning in Action</p>
+
+<p class="hero-description">
+    Nature rarely holds a pose. The "Intersections"— brief, geometric coincidences where growth meets light or where two separate lives align for a single breath. We often look at nature as a series of objects, but rarely as a series of meetings. This space is dedicated to the 'Intersection'— the precise second where growth, light and perspective align to create a geometry that will never exist in exactly this way again. We gather these moments not as objects, but as evidence of a quiet, temporary architecture.
+    
+<span class="hero-quote">"Built to witness the ordinary at the exact threshold of the unrepeatable."</span>
+<span class="hero-quote">"An effort dedicated to the intersection of time and chance: observing ethical truths of these unrepeatable moments looking beyond the ordinary to find the moment that happens only once."</span>
+
+    Not ordinary nature photography. Each frame records the exact, unrepeatable second where living growth, light and time intersect on our farmland—curated to transform passive viewing into active ecological intelligence.
+</p>
+
+            <!-- Live Dynamic Counter (Auto-fed from js/data.js) -->
+            <div class="live-counter-panel" aria-live="polite">
+                <div class="counter-header">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    <span class="counter-label">UNREPEATABLE MOMENTS ARCHIVED</span>
+                </div>
+                <div class="counter-numbers">
+                    <span id="liveCount" class="counter-value">000</span>
+                    <span class="counter-divider">/</span>
+                    <span id="targetCount" class="counter-target">500</span>
+                </div>
+                <div class="counter-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="500" aria-valuenow="0" id="progressTrack">
+                    <div class="counter-bar-fill" id="progressFill"></div>
+                </div>
+                <p class="counter-meta">All frames captured <em>in situ</em> &nbsp;·&nbsp; Aligned with UNESCO ESD 2030 (5 PAAs) &amp; UN SDGs</p>
+            </div>
+
+            <div class="hero-actions">
+                <a href="#archive" class="btn-primary">Enter the Archive</a>
+                <a href="#pillars" class="btn-ghost">Explore Philosophy</a>
+            </div>
+        </div>
+
+        <a href="#pillars" class="scroll-cue" aria-label="Scroll to Philosophy section">
+            <span>Witness</span>
+            <div class="scroll-line"></div>
+        </a>
+    </header>
+
+    <!-- 2] CIRCLES INFOGRAPH: ABOUT / WHAT'S UNIQUE / VISION / MISSION / GLOBAL ALIGNMENT -->
+    <section id="pillars" class="section-wrapper pillars-section">
+        <div class="section-header">
+            <span class="section-eyebrow">01 · Curatorial Architecture</span>
+            <h2 class="section-title">Five Rings of Synchrony</h2>
+            <p class="section-intro">
+                Select any ring below to explore how fleeting farmland observations evolve from stillness into global Green Skills.
+            </p>
+        </div>
+
+        <!-- Interactive 5-Circle Infographic -->
+        <div class="circles-infograph" id="circlesNav" role="tablist" aria-label="Core Philosophy Pillars">
+            <!-- Dynamically populated by js/app.js from js/data.js -->
+        </div>
+
+        <!-- Connected Detail Stage -->
+        <div class="pillar-stage" id="pillarStage" role="tabpanel" aria-live="polite">
+            <div class="pillar-stage-inner">
+                <div class="pillar-stage-meta">
+                    <span id="pillarIndex" class="mono-tag">RING 01 / 05</span>
+                    <span id="pillarTagline" class="stage-tagline"></span>
+                </div>
+                <h3 id="pillarHeading" class="stage-heading"></h3>
+                <p id="pillarBody" class="stage-body"></p>
+                <div id="pillarHighlights" class="stage-highlights"></div>
+            </div>
+        </div>
+
+        <!-- Global Alignment Matrix (UNESCO 5 PAAs + UN SDGs Quick-Filter Deck) -->
+        <div id="global-framework" class="framework-grid">
+            <div class="framework-card framework-card--unesco">
+                <div class="framework-header">
+                    <span class="mono-tag">UNESCO ESD FOR 2030</span>
+                    <h3>All 5 Priority Action Areas</h3>
+                    <p>Click any action area to filter the archive by real-world learning themes.</p>
+                </div>
+                <div id="paaOverviewList" class="framework-items"></div>
+            </div>
+
+            <div class="framework-card framework-card--un">
+                <div class="framework-header">
+                    <span class="mono-tag">UNITED NATIONS 2030 AGENDA</span>
+                    <h3>Applicable Sustainable Development Goals</h3>
+                    <p>Click any SDG badge to inspect farmland moments demonstrating that goal in action.</p>
+                </div>
+                <div id="sdgOverviewList" class="framework-items"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3] THE ARCHIVE (BUILT FOR 500 MOMENTS) -->
+    <section id="archive" class="section-wrapper archive-section">
+        <div class="section-header">
+            <span class="section-eyebrow">02 · Living Repository</span>
+            <h2 class="section-title">The Unrepeatable Archive</h2>
+            <p class="section-intro">
+                Every exhibit links an <em>in situ</em> coincidence of nature and time to UNESCO Priority Action Areas, UN SDGs, and a practical Green Skill lens.
+            </p>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="archive-controls">
+            <div class="search-box">
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search by archive no., title, story, or natural form (e.g. 'leaf', 'solar', '040')..."
+                    aria-label="Search archive exhibits"
+                >
+            </div>
+
+            <div class="filter-row">
+                <div class="filter-group">
+                    <span class="filter-label">UNESCO PAA:</span>
+                    <div id="paaFilterButtons" class="pill-group" role="group" aria-label="Filter by UNESCO Priority Action Area"></div>
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">UN SDG:</span>
+                    <div id="sdgFilterButtons" class="pill-group" role="group" aria-label="Filter by UN Sustainable Development Goal"></div>
+                </div>
+            </div>
+
+            <div class="results-bar">
+                <span id="resultsStatus" class="mono-tag">Loading archive...</span>
+                <button id="resetFiltersBtn" class="btn-reset hidden" type="button">Reset Filters</button>
+            </div>
+        </div>
+
+        <!-- Exhibit Grid -->
+        <main id="galleryGrid" class="gallery-grid" aria-live="polite"></main>
+
+        <!-- Batched Pagination for 500-Item Lightweight Performance -->
+        <div class="load-more-wrap">
+            <button id="loadMoreBtn" class="btn-secondary hidden" type="button">
+                Load More Moments
+            </button>
+        </div>
+    </section>
+
+    <!-- Closing Curatorial Statement -->
+    <section class="closing-statement">
+        <div class="closing-frame">
+            <p>
+                "We didn't curate the plant; we curated the second it decided to exist in that specific light. Nature is a repeatable commander already in action for millions of years—it does not make mistakes; it makes prototypes for new ways of being."
+            </p>
+        </div>
+    </section>
+
+<!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-row">
+            <div>All Moments Captured <em>In Situ</em></div>
+            <div>Green Thinking for Green Skills · Learning in Action</div>
+            <div>Time Is the Only Curator</div>
+        </div>
+        <div class="footer-copyright">
+            &copy; 2026 &nbsp;|&nbsp; FOR PLANET . FOR FUTURE . FOR LEGACY . FOR CONTINUITY &nbsp;|
+        </div>
+    </footer>
+
+
+    <!-- Floating Back to Top Arrow Tab -->
+    <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+        <span>TOP</span>
+    </button>
+
+
+
+    <!-- Exhibit Lightbox Modal -->
+    <div id="exhibitModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-container">
+            <button id="modalClose" class="modal-close" type="button" aria-label="Close exhibit">&times;</button>
+
+            <div class="modal-media">
+                <img id="modalImage" src="" alt="">
+                <div class="modal-nav-controls">
+                    <button id="modalPrev" class="modal-nav-btn" type="button" aria-label="Previous moment">&larr; Prev</button>
+                    <span id="modalArchiveNo" class="mono-tag"></span>
+                    <button id="modalNext" class="modal-nav-btn" type="button" aria-label="Next moment">Next &rarr;</button>
+                </div>
+            </div>
+
+            <div class="modal-details">
+                <div id="modalBadges" class="modal-badges"></div>
+                <h2 id="modalTitle" class="modal-title"></h2>
+                <p id="modalSubtitle" class="modal-subtitle"></p>
+                <div class="modal-divider"></div>
+                <p id="modalStory" class="modal-story"></p>
+
+                <!-- Learning in Action Box -->
+                <div class="action-lens-box">
+                    <span class="mono-tag">LEARNING IN ACTION · GREEN SKILL LENS</span>
+                    <p id="modalGreenSkill"></p>
+                </div>
+
+                <div class="modal-taxonomy">
+                    <div>
+                        <h4>UNESCO Priority Action Areas</h4>
+                        <ul id="modalPaaList"></ul>
+                    </div>
+                    <div>
+                        <h4>UN Sustainable Development Goals</h4>
+                        <ul id="modalSdgList"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load Data First, Then Application Logic -->
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
