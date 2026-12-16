@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/sitemap.xml
