@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/">
+<a href="https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/">
   <img src="assets/logo.png" alt="Beyond Sustainability — The Continuity Logo" width="88" />
 </a>
 
@@ -9,18 +9,18 @@
 
 **Developing Green Thinking for Green Skills — Learning in Action**
 
-[![Visit Live Observatory](https://img.shields.io/badge/LIVE%20OBSERVATORY-Visit%20The%20Synchrony%20Wing-74A882?style=for-the-badge&logo=googlechrome&logoColor=0E100F)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
-[![Archive Progress](https://img.shields.io/badge/UNREPEATABLE%20MOMENTS-208%20%2F%20500-C9A96E?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#archive)
-[![UNESCO ESD 2030](https://img.shields.io/badge/UNESCO%20ESD%202030-All%205%20PAAs-2D5A3D?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#global-framework)
-[![UN SDGs](https://img.shields.io/badge/UN%20SDGs-4.7%20%C2%B7%209%20%C2%B7%2012%20%C2%B7%2013%20%C2%B7%2015%20%C2%B7%2017-1C201D?style=for-the-badge)](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#global-framework)
+[![Visit Live Observatory](https://img.shields.io/badge/LIVE%20OBSERVATORY-Visit%20The%20Synchrony%20Wing-74A882?style=for-the-badge&logo=googlechrome&logoColor=0E100F)](https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/)
+[![Archive Progress](https://img.shields.io/badge/UNREPEATABLE%20MOMENTS-208%20%2F%20500-C9A96E?style=for-the-badge)](https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/#archive)
+[![UNESCO ESD 2030](https://img.shields.io/badge/UNESCO%20ESD%202030-All%205%20PAAs-2D5A3D?style=for-the-badge)](https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/#global-framework)
+[![UN SDGs](https://img.shields.io/badge/UN%20SDGs-4.7%20%C2%B7%209%20%C2%B7%2012%20%C2%B7%2013%20%C2%B7%2015%20%C2%B7%2017-1C201D?style=for-the-badge)](https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/#global-framework)
 
 <br />
 
-> **Live Website:** [**https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/**](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)
+> **Live Website:** [**https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/**](https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/)
 
 <br />
 
-<a href="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/">
+<a href="https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/">
   <img src="assets/hero-banner.jpg" alt="The Synchrony Wing — In Situ Farmland Observatory Hero Banner" width="100%" />
 </a>
 
@@ -47,7 +47,7 @@ A glimpse into four unrepeatable moments captured live on our farmland—each de
 <table>
   <tr>
     <td align="center" width="25%">
-      <a href="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#archive">
+      <a href="https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/#archive">
         <img src="images/200.jpg" alt="Round fuzzy brown Chikoo flower bud on an upright stalk with a side split resembling a vintage handheld microphone" width="220" />
       </a>
       <br />
@@ -56,7 +56,7 @@ A glimpse into four unrepeatable moments captured live on our farmland—each de
       <sub>PAA 2 · PAA 3 · PAA 4 | SDG 4.7 · 9 · 15</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#archive">
+      <a href="https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/#archive">
         <img src="images/201.jpg" alt="Inverted heart-shaped yellow senescent leaf on a stem mimicking a rearing golden cobra with an expanded hood" width="220" />
       </a>
       <br />
@@ -65,7 +65,7 @@ A glimpse into four unrepeatable moments captured live on our farmland—each de
       <sub>PAA 1–5 | SDG 4.7 · 9 · 12 · 15 · 17</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#archive">
+      <a href="https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/#archive">
         <img src="images/202.jpg" alt="Green leaf divided sharply down its central midrib between a senescent yellow left half and living green right half" width="220" />
       </a>
       <br />
@@ -74,7 +74,7 @@ A glimpse into four unrepeatable moments captured live on our farmland—each de
       <sub>PAA 2–5 | SDG 4.7 · 9 · 12 · 15</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#archive">
+      <a href="https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/#archive">
         <img src="images/205.jpg" alt="Tightly rolled green monocot leaf forming a spiraled cylindrical tower topped by a thin curled brown spire tip" width="220" />
       </a>
       <br />
@@ -85,7 +85,7 @@ A glimpse into four unrepeatable moments captured live on our farmland—each de
   </tr>
 </table>
 
-> Browse all **208+ moments** with full stories, zoom lightbox, and applied Green Skill lenses on the [**Live Archive →**](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#archive)
+> Browse all **208+ moments** with full stories, zoom lightbox, and applied Green Skill lenses on the [**Live Archive →**](https://gskg02-values.github.io/esd-unesco-green-skills-insitu-nature-archive/#archive)
 
 ---
 
